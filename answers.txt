@@ -1,0 +1,36 @@
+Assignment 2
+Code Examples Explanation:
+1. Process Creation Example (process_creation.c):
+ - This program demonstrates process creation using fork() system call
+ - fork() creates a new process by duplicating the calling process
+ - The child process runs concurrently with the parent process
+2. Linking Example (Fristfile.c + secondFile.c):
+ - Demonstrates how multiple source files are compiled and linked together
+ - Fristfile.c contains function definitions
+ - secondfile.c contains function declarations and main()
+3. Simple Program (simple_program.c):
+ - Demonstrates dynamic loading of libraries
+ - Uses standard C library functions (printf)
+ - Shows how external libraries are linked at runtime
+Job of the Linker:
+------------------
+The linker is responsible for:
+- Combining multiple object files into a single executable
+- Resolving symbolic references between object files
+- Handling library dependencies (both static and dynamic)
+- In our example: links Fristfile.o and Secondfile.o into output_program
+Job of the Loader:
+------------------
+The loader is responsible for:
+- Loading the executable file into memory
+- Setting up the memory map for the process
+- Resolving dynamic library dependencies at runtime
+- Performing address relocation if needed
+- In our example: loads simple_program and its shared libraries (libc.so.6)
+Makefile Explanation:
+---------------------
+- Compiles each program with proper flags
+- Handles dependencies between files
+- Provides clean target for removing build artifacts
+- Includes run target to execute all programs
+- Demonstrates both compilation and linking processes
